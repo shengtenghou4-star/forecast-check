@@ -1,0 +1,8 @@
+{
+  "id": "forecast-check",
+  "brand": "Forecast Check",
+  "accent": "#245896",
+  "tag": "MAE  /  RMSE  /  °C",
+  "icon": "±",
+  "version": "0.1.0-rc.1"
+}
